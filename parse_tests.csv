@@ -1,0 +1,7 @@
+url,parsed_domain,parse_ok
+https://example.com,example.com,True
+example.com,example.com,True
+http://,,False
+https://,,False
+://bad-url,,False
+http://[invalid,,False
